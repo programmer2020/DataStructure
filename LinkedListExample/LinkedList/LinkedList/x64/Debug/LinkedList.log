@@ -1,0 +1,3 @@
+﻿  LinkedList.cpp
+D:\Diploma\autumn_2024-2025\DataStructure\Eldousoki\projects\LinkedListExample\LinkedList\LinkedList\LinkedList.cpp(64,1): warning C4715: 'LinkedList::isfound': not all control paths return a value
+  LinkedList.vcxproj -> D:\Diploma\autumn_2024-2025\DataStructure\Eldousoki\projects\LinkedListExample\LinkedList\x64\Debug\LinkedList.exe
